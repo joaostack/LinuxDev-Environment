@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">LinuxDev Environment</title>
+<desc id="desc">Terminal Fedora, tema Neon Haze com linhas douradas e ciano.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1017"/><stop offset="1" stop-color="#201710"/></linearGradient><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#77dde0" stroke-opacity=".09"/></pattern></defs>
+<rect width="1200" height="300" rx="12" fill="url(#bg)"/><rect width="1200" height="300" rx="12" fill="url(#grid)"/>
+<path d="M38 42H1162M38 258H1162" stroke="#ffb86c" stroke-opacity=".5"/>
+<text x="58" y="78" font-family="monospace" font-size="16" fill="#77dde0">◈  JOAOSTACK / DEVELOPER WORKSTATION</text>
+<text x="54" y="153" font-family="monospace" font-size="54" font-weight="bold" fill="#e8dfd0">LINUXDEV</text>
+<text x="58" y="204" font-family="monospace" font-size="29" fill="#ffb86c">ENVIRONMENT  /  FEDORA</text>
+<rect x="790" y="70" width="338" height="151" rx="7" fill="#10151d" stroke="#423c32"/>
+<text x="818" y="103" font-family="monospace" font-size="15" fill="#ffb86c">◈ NEON  ~/projects</text>
+<text x="818" y="137" font-family="monospace" font-size="16" fill="#77dde0">$ nvim</text>
+<text x="818" y="169" font-family="monospace" font-size="16" fill="#e8dfd0">ZSH / STARSHIP / TMUX</text>
+<text x="818" y="198" font-family="monospace" font-size="14" fill="#b7a99a">SYSTEM READY</text>
+</svg>

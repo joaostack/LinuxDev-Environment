@@ -1,0 +1,5 @@
+/.cache/
+/backups/
+*.log
+.env
+.env.*
